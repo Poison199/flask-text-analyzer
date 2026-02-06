@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<h1>Welcome to {{ name }}</h1>
+
+<ul>
+{% for tech in techs %}
+    <li>{{ tech }}</li>
+{% endfor %}
+</ul>
+
+{% endblock %}
